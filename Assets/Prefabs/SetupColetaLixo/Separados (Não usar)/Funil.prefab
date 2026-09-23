@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3158408778699289474
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1481276146744441336}
+  m_Layer: 0
+  m_Name: PontoSpawn
+  m_TagString: Untagged
+  m_Icon: {fileID: 8418204508859773708, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1481276146744441336
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3158408778699289474}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 967469556647596228}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &6972171760880655319
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 967469556647596228}
+  - component: {fileID: 7441595080097331152}
+  m_Layer: 0
+  m_Name: Funil
+  m_TagString: Untagged
+  m_Icon: {fileID: 419385456094870383, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &967469556647596228
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6972171760880655319}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 10, y: 9, z: -0.13379914}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1481276146744441336}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7441595080097331152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6972171760880655319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82a176a90bbbd1740be6c8e8e863365d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Funil
+  lixo:
+  - {fileID: 5222797840942154705, guid: 273a72e70735f964abeabc2a4e6178d2, type: 3}
+  - {fileID: 1551466540485071728, guid: b7f639277dbace84ba4a2efa6aacf2ce, type: 3}
+  - {fileID: 1306973019249710021, guid: 5adf614cf01a2884b90bda0b58165d06, type: 3}
+  - {fileID: 3891117199692472433, guid: a178807d43b5c904092181931dcd4215, type: 3}
+  - {fileID: 2965105231151301154, guid: aac247dec11c593439618649743a404d, type: 3}
+  - {fileID: 8804557076603375737, guid: 23ab0a0af2b97054d912d91b07b4f170, type: 3}
+  - {fileID: 6304595783113426567, guid: 8488126e08e007049b36424048dad03b, type: 3}
+  - {fileID: 7346254166962071927, guid: 8e027074c37c65242ba8598601f79384, type: 3}
+  - {fileID: 9222264672167255976, guid: 48ce008150749b941a282ca14b9c2d53, type: 3}
+  - {fileID: 2528897853210458581, guid: d697576b8134aac4ba976ed3a6c226cd, type: 3}
+  - {fileID: 6575503107154902921, guid: 442dc816af0bfb0488f5cd8923272d11, type: 3}
+  - {fileID: 3786149642589133345, guid: abd1cb8fc6fe90b4e9abe8a61d963066, type: 3}
+  - {fileID: 3861298031404887241, guid: a6a8a9983f762b1418e611992105980c, type: 3}
+  - {fileID: 1825767660676671660, guid: dbe9730845267e346b7a9f5ac895a559, type: 3}
+  - {fileID: 7604152943636659018, guid: 08ee4364c96776d428971f3f14dfb311, type: 3}
+  - {fileID: 7815625721255345690, guid: e398d553fefcfa148b6c6f56aa9e43d8, type: 3}
+  - {fileID: 585060589604648430, guid: ed36037b52b7049488dc3e43cb375ab7, type: 3}
+  - {fileID: 6354029754860736504, guid: f0e44894967cd294d8968b7f8611e3df, type: 3}
+  - {fileID: 2796033125834397467, guid: 0a6187c259ab7004089f7308175c9cf5, type: 3}
+  - {fileID: 1548828884471226621, guid: e5dd2b8802616494ba2c9c6219982419, type: 3}
+  - {fileID: 5998395490021034797, guid: c81c42af45513d14fa9731a7150aee9d, type: 3}
+  - {fileID: 5505912861229922321, guid: ae671417b7b7832488a8971525defed8, type: 3}
+  - {fileID: 3334728511160600104, guid: fd89b40e8f087764ba83e87721a2ca96, type: 3}
+  - {fileID: 2049019444095175483, guid: 1aac8e2b6db7ab540849f8dc1d1f0e46, type: 3}
+  - {fileID: 4863214077778475850, guid: 2cd0223d2068c60458c0457fdb7946d6, type: 3}
+  - {fileID: 3698100180096615076, guid: adac8fbc0d2c19f43b5d1d56fbb62457, type: 3}
+  - {fileID: 8867811902630303394, guid: ca37a5fd21bf8444fb6b8959a602ea93, type: 3}
+  - {fileID: 8772026965988596023, guid: 86212fef39e462841aaf702ff8b60212, type: 3}
+  - {fileID: 6142097022323285290, guid: 1c278c54d5dd85d4db092e5643c6d396, type: 3}
+  - {fileID: 6931086703689901485, guid: 82a667fd7c94b7545933b3dab0bf2781, type: 3}
+  - {fileID: 1232102352789180248, guid: 39145a826ff062f4984180c9bfd7a0f3, type: 3}
+  - {fileID: 6879702240105271518, guid: b03e0cee3927cce4a88f0bd8d651e532, type: 3}
+  - {fileID: 5134709886631639770, guid: 0426a9f70b6fe4e4ab72669ba86af4e0, type: 3}
+  pontoSpawn: {fileID: 1481276146744441336}
+  tempoSpawn: 3
