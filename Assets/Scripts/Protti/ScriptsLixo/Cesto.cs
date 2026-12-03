@@ -3,6 +3,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
+namespace Protti
+{
 public class Cesto : MonoBehaviour
 {
     public List<Transform> itens_caidos_cesto = new(); //Lista de itens que caem no cesto.
@@ -84,4 +86,5 @@ public class Cesto : MonoBehaviour
         yield return new WaitForSeconds(5);
         Destroy(lixo.gameObject);
     }
+}
 }

@@ -1,5 +1,7 @@
 using UnityEngine;
 
+namespace Protti
+{
 public class Lixeira : MonoBehaviour
 {
     public LixoSO lixoSO;
@@ -20,4 +22,5 @@ public class Lixeira : MonoBehaviour
             Destroy(other.gameObject);
         }
     }
+}
 }
